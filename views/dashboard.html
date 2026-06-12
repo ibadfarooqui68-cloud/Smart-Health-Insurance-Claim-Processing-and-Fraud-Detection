@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard | OS CCP Health Claim System</title>
+  <link rel="stylesheet" href="/public/css/style.css">
+</head>
+<body data-page="dashboard">
+  <div class="app">
+    <aside class="sidebar">
+  <a class="brand" href="/dashboard">
+    <span class="brand-icon">OS</span>
+    <span><b>Health Claim OS</b><small>Node.js Simulator</small></span>
+  </a>
+  <nav class="nav">
+    <a href="/dashboard">Dashboard</a>
+    <a href="/submit-claim">Submit Claim</a>
+    <a href="/officer-review">Officer Review</a>
+    <a href="/tracking">Claim Tracking</a>
+    <a href="/os-simulation">OS Simulation</a>
+    <a href="/login">Logout</a>
+  </nav>
+  <div class="sidebar-note">
+    <b>OS Mapping:</b><br>
+    Claims are treated as processes. Fraud scoring is processing logic. Medical files consume memory. Officer review is protected using synchronization concepts.
+  </div>
+</aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="page-title">
+          <h1>Dashboard</h1>
+          <p>Live overview of claims, process queue, fraud risk, and OS resource usage.</p>
+        </div>
+        <div class="actions">
+          <button id="reset-data" class="btn secondary" type="button">Reset Demo Data</button>
+          <a class="btn secondary" href="/os-simulation">Open OS Simulation</a>
+          <a class="btn" href="/submit-claim">New Claim</a>
+        </div>
+      </header>
+      
+<section class="hero-dashboard">
+  <div class="hero-copy">
+    <span class="eyebrow">Operating System Control Center</span>
+    <h2>Smart Health Insurance Claim Processing OS Simulator</h2>
+    <p>Claims are converted into OS-like processes, arranged in a ready queue, scheduled by CPU algorithms, allocated memory, and protected through synchronized officer review.</p>
+    <div class="chip-row"><span>FCFS</span><span>Priority Scheduling</span><span>Round Robin</span><span>First/Best/Worst Fit</span></div>
+  </div>
+  <div class="hero-terminal">
+    <div class="terminal-bar"><i></i><i></i><i></i><b>node server.js</b></div>
+    <pre>Server: http://localhost:3000
+Queue: claims → ready queue
+CPU: scheduler active
+Memory: allocation simulator ready
+Sync: critical section protected</pre>
+  </div>
+</section>
+
+<section class="grid cols-4">
+  <article class="card metric"><div><p>Total Claims</p><div id="metric-total" class="num">0</div></div><div class="metric-icon">C</div></article>
+  <article class="card metric"><div><p>Queued Processes</p><div id="metric-queued" class="num">0</div></div><div class="metric-icon">Q</div></article>
+  <article class="card metric"><div><p>Average Fraud Risk</p><div id="metric-risk" class="num">0%</div></div><div class="metric-icon">R</div></article>
+  <article class="card metric"><div><p>Memory Requested</p><div id="metric-memory" class="num">0 MB</div></div><div class="metric-icon">M</div></article>
+</section>
+
+<section class="grid cols-2" style="margin-top:1rem">
+  <article class="card">
+    <h3>OS Process Queue</h3>
+    <div id="process-queue" class="grid"></div>
+  </article>
+  <article class="card">
+    <h3>Fraud Risk Monitor</h3>
+    <div id="risk-list" class="grid"></div>
+  </article>
+</section>
+
+<section class="card" style="margin-top:1rem">
+  <h3>Recent Claims</h3>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Claim</th><th>Patient</th><th>Hospital</th><th>Treatment</th><th>Amount</th><th>Priority</th><th>Risk</th><th>Status</th></tr>
+      </thead>
+      <tbody id="recent-claims"></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="card" style="margin-top:1rem">
+  <h3>Report Diagrams Preview</h3>
+  <div id="diagram-preview" class="diagram-grid"></div>
+</section>
+
+    </main>
+  </div>
+  <script src="/public/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OS Simulation | OS CCP Health Claim System</title>
+  <link rel="stylesheet" href="/public/css/style.css">
+</head>
+<body data-page="simulation">
+  <div class="app">
+    <aside class="sidebar">
+  <a class="brand" href="/dashboard">
+    <span class="brand-icon">OS</span>
+    <span><b>Health Claim OS</b><small>Node.js Simulator</small></span>
+  </a>
+  <nav class="nav">
+    <a href="/dashboard">Dashboard</a>
+    <a href="/submit-claim">Submit Claim</a>
+    <a href="/officer-review">Officer Review</a>
+    <a href="/tracking">Claim Tracking</a>
+    <a href="/os-simulation">OS Simulation</a>
+    <a href="/login">Logout</a>
+  </nav>
+  <div class="sidebar-note">
+    <b>OS Mapping:</b><br>
+    Claims are treated as processes. Fraud scoring is processing logic. Medical files consume memory. Officer review is protected using synchronization concepts.
+  </div>
+</aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="page-title">
+          <h1>OS Simulation</h1>
+          <p>Run CPU scheduling and memory allocation algorithms on live claim data.</p>
+        </div>
+        <div class="actions">
+          <a class="btn secondary" href="/os-simulation">Open OS Simulation</a>
+          <a class="btn" href="/submit-claim">New Claim</a>
+        </div>
+      </header>
+      
+<section class="simulation-banner">
+  <div>
+    <span class="eyebrow">Live Operating System Demonstration</span>
+    <h2>Run Scheduling and Memory Allocation on Real Claim Records</h2>
+    <p>Use this page in your presentation to prove that the project is not only a dashboard; it actively simulates OS algorithms on health insurance claim processes.</p>
+  </div>
+  <div class="mini-steps"><span>Ready Queue</span><span>CPU Scheduler</span><span>Memory Blocks</span><span>Audit Log</span></div>
+</section>
+
+<section class="grid cols-2">
+  <article class="card">
+    <h3>CPU Scheduling Simulator</h3>
+    <div class="form-grid">
+      <div class="form-field">
+        <label>Algorithm</label>
+        <select id="algorithm">
+          <option value="fcfs">FCFS</option>
+          <option value="priority">Priority Scheduling</option>
+          <option value="roundRobin">Round Robin</option>
+        </select>
+      </div>
+      <div class="form-field">
+        <label>Time Quantum</label>
+        <input id="quantum" type="number" min="1" value="3">
+      </div>
+      <div class="full"><button id="run-schedule" class="btn">Run Scheduling</button></div>
+    </div>
+    <div id="schedule-output" style="margin-top:1rem"></div>
+  </article>
+
+  <article class="card">
+    <h3>Memory Allocation Simulator</h3>
+    <div class="form-grid">
+      <div class="form-field">
+        <label>Strategy</label>
+        <select id="memory-strategy">
+          <option value="firstFit">First Fit</option>
+          <option value="bestFit">Best Fit</option>
+          <option value="worstFit">Worst Fit</option>
+        </select>
+      </div>
+      <div class="form-field">
+        <label>Memory Blocks (MB)</label>
+        <input id="memory-blocks" value="128, 256, 512, 1024">
+      </div>
+      <div class="full"><button id="run-memory" class="btn">Run Allocation</button></div>
+    </div>
+    <div id="memory-output" style="margin-top:1rem"></div>
+  </article>
+</section>
+
+<section class="card" style="margin-top:1rem">
+  <h3>OS Concepts Used in This Node.js Project</h3>
+  <div class="grid cols-4">
+    <div class="os-panel"><b>Process Management</b><p style="color:var(--muted)">Each insurance claim is treated as a process.</p></div>
+    <div class="os-panel"><b>CPU Scheduling</b><p style="color:var(--muted)">Claims are processed using FCFS, Priority, or Round Robin.</p></div>
+    <div class="os-panel"><b>Memory Management</b><p style="color:var(--muted)">Documents and claim data consume simulated memory blocks.</p></div>
+    <div class="os-panel"><b>Synchronization</b><p style="color:var(--muted)">Officer review represents a critical section and audit logging.</p></div>
+  </div>
+</section>
+
+    </main>
+  </div>
+  <script src="/public/js/app.js"></script>
+</body>
+</html>

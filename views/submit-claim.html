@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Submit Claim | OS CCP Health Claim System</title>
+  <link rel="stylesheet" href="/public/css/style.css">
+</head>
+<body data-page="submit">
+  <div class="app">
+    <aside class="sidebar">
+  <a class="brand" href="/dashboard">
+    <span class="brand-icon">OS</span>
+    <span><b>Health Claim OS</b><small>Node.js Simulator</small></span>
+  </a>
+  <nav class="nav">
+    <a href="/dashboard">Dashboard</a>
+    <a href="/submit-claim">Submit Claim</a>
+    <a href="/officer-review">Officer Review</a>
+    <a href="/tracking">Claim Tracking</a>
+    <a href="/os-simulation">OS Simulation</a>
+    <a href="/login">Logout</a>
+  </nav>
+  <div class="sidebar-note">
+    <b>OS Mapping:</b><br>
+    Claims are treated as processes. Fraud scoring is processing logic. Medical files consume memory. Officer review is protected using synchronization concepts.
+  </div>
+</aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="page-title">
+          <h1>Submit Claim</h1>
+          <p>Hospital user submits a claim. The system converts it into an OS-like process.</p>
+        </div>
+        <div class="actions">
+          <a class="btn secondary" href="/os-simulation">Open OS Simulation</a>
+          <a class="btn" href="/submit-claim">New Claim</a>
+        </div>
+      </header>
+      
+<section class="simulation-banner compact">
+  <div>
+    <span class="eyebrow">Hospital User Module</span>
+    <h2>Create a New Claim Process</h2>
+    <p>Each submitted claim receives a process ID, CPU burst time, priority value, memory requirement, and fraud-risk score.</p>
+  </div>
+</section>
+
+<section class="grid cols-2">
+  <article class="card">
+    <h3>Claim Submission Form</h3>
+    <form id="claim-form" class="form-grid">
+      <div class="form-field"><label>Patient Name</label><input name="patient" required placeholder="e.g., Muhammad Ibad"></div>
+      <div class="form-field"><label>Policy Number</label><input name="policy" required placeholder="e.g., POL-70339"></div>
+      <div class="form-field"><label>Hospital Name</label><input name="hospital" required placeholder="e.g., Iqra Medical Center"></div>
+      <div class="form-field"><label>Treatment Type</label><input name="treatment" required placeholder="e.g., Emergency Treatment"></div>
+      <div class="form-field"><label>Claim Amount (PKR)</label><input type="number" min="0" name="amount" required value="120000"></div>
+      <div class="form-field"><label>Uploaded Documents</label><input type="number" min="0" name="documents" required value="4"></div>
+      <div class="form-field"><label>CPU Priority</label><select name="priority"><option value="1">1 - High</option><option value="2">2 - Medium</option><option value="3">3 - Low</option></select></div>
+      <div class="form-field"><label>CPU Burst Time</label><input type="number" min="1" name="burstTime" required value="5"></div>
+      <div class="form-field full"><label>Memory Required (MB)</label><input type="number" min="32" name="memoryRequired" required value="128"></div>
+      <div class="full"><button class="btn" type="submit">Submit Claim to Process Queue</button></div>
+    </form>
+  </article>
+
+  <aside class="card">
+    <h3>OS Interpretation</h3>
+    <div class="os-panel">
+      <ul class="os-list">
+        <li><span>New claim</span><b>New Process</b></li>
+        <li><span>Priority field</span><b>Scheduler decision</b></li>
+        <li><span>Burst time</span><b>CPU execution time</b></li>
+        <li><span>Documents</span><b>Memory usage</b></li>
+        <li><span>Officer review</span><b>Critical section</b></li>
+      </ul>
+    </div>
+    <div id="claim-result" style="margin-top:1rem"></div>
+  </aside>
+</section>
+
+    </main>
+  </div>
+  <script src="/public/js/app.js"></script>
+</body>
+</html>

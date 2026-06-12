@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login | OS CCP Health Claim System</title>
+  <link rel="stylesheet" href="/public/css/style.css">
+</head>
+<body data-page="login">
+  <main class="login-page">
+    <section class="login-hero">
+      <div>
+        <div class="logo-pill">OS CCP • Node.js Dashboard</div>
+        <h1>Smart Claim Processing OS Simulator</h1>
+        <p>
+          A Node.js web application that maps health insurance claims to core Operating System concepts:
+          process queues, CPU scheduling, memory allocation, synchronization, access control, and audit logs.
+        </p>
+        <div class="hero-grid">
+          <div class="hero-card"><b>CPU</b><span>FCFS, Priority, Round Robin</span></div>
+          <div class="hero-card"><b>Memory</b><span>First Fit, Best Fit, Worst Fit</span></div>
+          <div class="hero-card"><b>Security</b><span>Role-based access + audit trail</span></div>
+        </div>
+      </div>
+      <p style="position:relative;z-index:1;margin-bottom:0">Built for: Smart Health Insurance Claim Processing and Fraud Detection System</p>
+    </section>
+
+    <section class="login-card">
+      <h2>Enter Dashboard</h2>
+      <p>Select a role to simulate how different users interact with the claim processing system.</p>
+      <div class="form-field">
+        <label for="role">User Role</label>
+        <select id="role">
+          <option>Hospital User</option>
+          <option>Policyholder</option>
+          <option>Insurance Officer</option>
+          <option>System Admin</option>
+        </select>
+      </div>
+      <button id="login-btn" class="btn" style="width:100%;margin-top:1rem">Open Node.js Web App</button>
+      <div class="os-panel" style="margin-top:1.2rem">
+        <h3>Why this is OS-based?</h3>
+        <ul class="os-list">
+          <li><span>Claim</span><b>Process</b></li>
+          <li><span>Claim queue</span><b>Ready Queue</b></li>
+          <li><span>Document storage</span><b>Memory Allocation</b></li>
+          <li><span>Officer decision</span><b>Critical Section</b></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <script src="/public/js/app.js"></script>
+</body>
+</html>

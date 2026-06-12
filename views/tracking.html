@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claim Tracking | OS CCP Health Claim System</title>
+  <link rel="stylesheet" href="/public/css/style.css">
+</head>
+<body data-page="tracking">
+  <div class="app">
+    <aside class="sidebar">
+  <a class="brand" href="/dashboard">
+    <span class="brand-icon">OS</span>
+    <span><b>Health Claim OS</b><small>Node.js Simulator</small></span>
+  </a>
+  <nav class="nav">
+    <a href="/dashboard">Dashboard</a>
+    <a href="/submit-claim">Submit Claim</a>
+    <a href="/officer-review">Officer Review</a>
+    <a href="/tracking">Claim Tracking</a>
+    <a href="/os-simulation">OS Simulation</a>
+    <a href="/login">Logout</a>
+  </nav>
+  <div class="sidebar-note">
+    <b>OS Mapping:</b><br>
+    Claims are treated as processes. Fraud scoring is processing logic. Medical files consume memory. Officer review is protected using synchronization concepts.
+  </div>
+</aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="page-title">
+          <h1>Claim Tracking</h1>
+          <p>Policyholder checks status updates, claim progress, fraud score, and officer comments.</p>
+        </div>
+        <div class="actions">
+          <a class="btn secondary" href="/os-simulation">Open OS Simulation</a>
+          <a class="btn" href="/submit-claim">New Claim</a>
+        </div>
+      </header>
+      
+<section class="simulation-banner compact">
+  <div>
+    <span class="eyebrow">Policyholder Module</span>
+    <h2>Claim Tracking and Notification View</h2>
+    <p>Track the current process state, fraud score, validation stage, and officer decision comments.</p>
+  </div>
+</section>
+
+<section class="card">
+  <div class="topbar" style="margin-bottom:1rem">
+    <div><h3>Search Claim Status</h3><p style="color:var(--muted);margin:.2rem 0 0">Search by claim ID, patient, policy, hospital, or status.</p></div>
+    <input id="tracking-search" class="searchbar" placeholder="Search claim...">
+  </div>
+  <div id="tracking-results" class="grid cols-2"></div>
+</section>
+
+    </main>
+  </div>
+  <script src="/public/js/app.js"></script>
+</body>
+</html>

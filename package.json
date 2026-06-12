@@ -1,0 +1,20 @@
+{
+  "name": "os-ccp-health-claim-system",
+  "version": "1.0.0",
+  "description": "Operating System CCP: Smart Health Insurance Claim Processing and Fraud Detection System using Node.js.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "operating-system",
+    "nodejs",
+    "cpu-scheduling",
+    "memory-management",
+    "health-insurance",
+    "ccp"
+  ],
+  "author": "Muhammad Ibad Farooqui",
+  "license": "MIT"
+}
